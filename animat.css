@@ -1,0 +1,53 @@
+/* @font-face {
+  font-family: Livvic;
+  src: url("fonts/Livvic-Medium.ttf");
+}
+body {
+  font-family: Livvic;
+  background-color: goldenrod;
+  color: brown;
+  text-align: right;
+}
+h1 {
+  color: red;
+  text-decoration: underline;
+}
+p {
+  font-size: 16px;
+  color: yellow;
+}
+.ss2 {
+  color: blue;
+}
+#link {
+  text-decoration: none;
+  color: red;
+}
+.ife {
+  font-family: Livvic;
+  font-size: 30px;
+  color: white;
+  text-align: center;
+  text-transform: capitalize;
+}
+#kehinde {
+  background-color: skyblue;
+  border: 5px solid red;
+  padding: 20px;
+  margin: 20px;
+  width: 250px;
+  text-align: center;
+} */
+.flex-container {
+  display: flex;
+  flex-direction: row-reverse;
+}
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+/* .item-1 {
+  grid-column: span 2;
+  grid-row: span 2;
+  border: 1px solid #000;
+} */
